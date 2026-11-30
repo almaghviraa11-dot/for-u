@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>a little wish for you 🎀</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff8fa;
+  font-family: 'Nunito', sans-serif;
+  color: #806472;
+  padding: 18px;
+}
+
+.container {
+  max-width: 760px;
+  margin: auto;
+}
+
+/* HEADER */
+
+.hero {
+  background: #fff0f5;
+  border: 1px solid #f1d6e1;
+  border-radius: 28px;
+  text-align: center;
+  padding: 38px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "✿";
+  position: absolute;
+  top: 15px;
+  left: 18px;
+  color: #d9a9bc;
+  font-size: 22px;
+}
+
+.hero::after {
+  content: "୨ৎ";
+  position: absolute;
+  bottom: 14px;
+  right: 18px;
+  color: #d9a9bc;
+  font-size: 23px;
+}
+
+.bow {
+  font-size: 36px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #bd8da1;
+  margin-top: 13px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 8vw, 51px);
+  font-weight: normal;
+  color: #b77591;
+  margin: 14px 0;
+}
+
+.hero p {
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #b48a9d;
+  margin-top: 17px;
+}
+
+/* LITTLE DIVIDER */
+
+.divider {
+  text-align: center;
+  color: #d2a1b5;
+  margin: 23px 0;
+  letter-spacing: 5px;
+}
+
+/* WISH CARDS */
+
+.heading {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  font-size: 24px;
+  font-weight: normal;
+  color: #b77591;
+  margin: 27px 0 17px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #f1dce4;
+  border-radius: 21px;
+  padding: 22px 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  background: #fff3f7;
+}
+
+.icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #b77b94;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* RANDOM WISH */
+
+.wish-box {
+  background: #fff;
+  border: 1px dashed #e3b4c6;
+  border-radius: 24px;
+  padding: 26px 18px;
+  text-align: center;
+}
+
+.wish-label {
+  color: #c18ba1;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+#wish {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  line-height: 1.9;
+  color: #987687;
+  min-height: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  background: #e8b9cc;
+  border: none;
+  color: white;
+  border-radius: 30px;
+  padding: 13px 22px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 13px;
+  margin-top: 18px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+button:hover {
+  background: #d59ab2;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+/* ENDING */
+
+.ending {
+  background: #fff0f5;
+  border: 1px solid #f1d6e1;
+  border-radius: 23px;
+  text-align: center;
+  padding: 25px 18px;
+  margin-top: 20px;
+}
+
+.ending p {
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.signature {
+  font-family: 'Playfair Display', serif;
+  color: #b77591;
+  font-size: 18px;
+  margin-top: 16px;
+}
+
+.footer {
+  text-align: center;
+  font-size: 11px;
+  color: #c29aaa;
+  line-height: 1.9;
+  margin: 24px 0 8px;
+}
+
+/* ANIMATION */
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+  body {
+    padding: 12px;
+  }
+
+  .hero {
+    padding: 30px 16px;
+    border-radius: 23px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    gap: 14px;
+    padding: 17px;
+  }
+
+  .icon {
+    min-width: 35px;
+    margin: 0;
+  }
+
+  .heading {
+    font-size: 22px;
+  }
+
+  .wish-box {
+    padding: 23px 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HELLO -->
+
+  <div class="hero">
+
+    <div class="bow">🎀</div>
+
+    <div class="label">a tiny corner full of good wishes</div>
+
+    <h1>hi, you! ♡</h1>
+
+    <p>
+      here's a little page filled with good things<br>
+      that i hope find their way to you.
+    </p>
+
+    <div class="subtitle">
+      nothing fancy, just a bunch of wishes for you ✿
+    </div>
+
+  </div>
+
+  <div class="divider">୨ৎ ── ✿ ── ୨ৎ</div>
+
+  <!-- WISHES -->
+
+  <h2 class="heading">little wishes for you</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">🌷</div>
+      <div>
+        <h3>get well soon!</h3>
+        <p>semoga cepet sembuh ia nteng, feel better soon, and may every day feel a little easier.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">☁️</div>
+      <div>
+        <h3>peaceful days</h3>
+        <p>semoga pikiran & hati kamu tenang dan lega yaa, and everything feels less overwhelming.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🍰</div>
+      <div>
+        <h3>little happiness</h3>
+        <p>semoga ada makanan enak, funny moments, and unexpected good news today.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌙</div>
+      <div>
+        <h3>sweet dreams</h3>
+        <p>hope you get enough rest, tidur nyenyak, and wake up feeling much better.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="divider">✿ ── ♡ ── ✿</div>
+
+  <!-- RANDOM WISH BUTTON -->
+
+  <h2 class="heading">a wish just for today</h2>
+
+  <div class="wish-box">
+
+    <div class="wish-label">
+      ✧ TAP TO OPEN A LITTLE WISH ✧
+    </div>
+
+    <p id="wish">
+      semoga hari ini dan seterusnya ada hal kecil
+      yang bikin kamu senyum. ♡
+    </p>
+
+    <button onclick="newWish()">
+      tap for a little wish 🎀
+    </button>
+
+  </div>
+
+  <!-- CLOSING -->
+
+  <div class="ending">
+
+    <p>
+      semoga dunia selalu lembut ke kamu yaa.<br>
+      take your time, get enough rest,<br>
+      and don't forget that better days are coming. ♡
+    </p>
+
+    <div class="signature">
+      with love, alma ♡
+    </div>
+
+  </div>
+
+  <div class="footer">
+    a little reminder that good things still exist ✿<br>
+    made with kindness & a tiny bit of boredom
+  </div>
+
+</div>
+
+<script>
+
+const wishes = [
+
+  "Semoga cepat sehat, cepat pulih, and back to your usual silly self soon. ♡",
+
+  "May today bring you a little peace, a lot of comfort, and zero unnecessary problems.",
+
+  "Semoga hal-hal baik datang tanpa harus kamu cari terlalu jauh. You deserve nice things, too.",
+
+  "I hope you laugh at something really silly today. A little happiness is still happiness. 🎀",
+
+  "Semoga semua yang bikin kamu capek pelan-pelan membaik. One day at a time, okay?",
+
+  "Don't forget to eat, drink enough, and get some rest. Your daily reminder from this random website.",
+
+  "May your days be filled with good food, good mood, and people who make you laugh.",
+
+  "Semoga besok lebih baik dari hari ini, and the days after that even better.",
+
+  "Sending you lots of good wishes. No need to reply, just take care and feel better soon. ♡",
+
+  "Semoga selalu ada alasan buat senyum, even on the most random days.",
+
+  "hope life goes easy on you for a while. you've got enough things to deal with already.",
+
+  "a little wish: semoga sehat selalu, bahagia selalu, and jangan lupa jadi manusia yang rajin mamam iaa."
+];
+
+function newWish() {
+  const randomIndex = Math.floor(Math.random() * wishes.length);
+
+  document.getElementById("wish").innerText =
+    wishes[randomIndex];
+}
+
+</script>
+
+</body>
+</html>
